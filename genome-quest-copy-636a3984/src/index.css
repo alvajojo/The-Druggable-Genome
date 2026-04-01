@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --background: 240 20% 97%;
+    --foreground: 240 20% 6%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 20% 6%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 20% 6%;
+    --primary: 258 60% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 200 60% 94%;
+    --secondary-foreground: 200 60% 20%;
+    --muted: 240 10% 92%;
+    --muted-foreground: 240 10% 42%;
+    --accent: 168 60% 42%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 12% 88%;
+    --input: 240 12% 88%;
+    --ring: 258 60% 52%;
+    --chart-1: 258 60% 52%;
+    --chart-2: 168 60% 42%;
+    --chart-3: 200 60% 50%;
+    --chart-4: 32 80% 55%;
+    --chart-5: 340 65% 55%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 20% 6%;
+    --foreground: 240 10% 95%;
+    --card: 240 18% 10%;
+    --card-foreground: 240 10% 95%;
+    --popover: 240 18% 10%;
+    --popover-foreground: 240 10% 95%;
+    --primary: 258 60% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 200 40% 15%;
+    --secondary-foreground: 200 40% 85%;
+    --muted: 240 15% 15%;
+    --muted-foreground: 240 10% 55%;
+    --accent: 168 50% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 15% 18%;
+    --input: 240 15% 18%;
+    --ring: 258 60% 60%;
+    --chart-1: 258 60% 60%;
+    --chart-2: 168 50% 45%;
+    --chart-3: 200 50% 55%;
+    --chart-4: 32 70% 55%;
+    --chart-5: 340 60% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
